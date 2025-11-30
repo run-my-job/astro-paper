@@ -10,12 +10,12 @@ on:
       - edited
       - synchronize
       - reopened
-  workflow_call:
+  workflow_call: null
 
 jobs:
   build:
     name: Code standards & build
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     timeout-minutes: 3
 
     strategy:
